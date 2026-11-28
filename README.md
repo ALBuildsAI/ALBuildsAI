@@ -17,6 +17,8 @@ I'm particularly interested in using AI and automation to simplify complex proce
 
 A simple daily habit and accountability app designed to help people stay consistent without complicated tracking systems. Built using AI-assisted development and currently in beta testing.
 
+[View project case study](projects/non-negotiables.md) | [Try the live beta](https://non-negotiables-app-track.replit.app)
+
 ### AI and workflow automation
 
 Exploring practical ways to use AI, ChatGPT, Replit, and Google Sheets to simplify manual processes and build useful tools.
