@@ -30,5 +30,5 @@ I'm interested in AI implementation, workflow automation, technical consulting, 
 ## Contact
 
 - Email: [albuildsai.tech@gmail.com](mailto:albuildsai.tech@gmail.com)
-- X: [@ALBuildsAI](https://x.com/ALBuildsAI)
+- X: [@albuildsaitech](https://x.com/albuildsaitech)
 - Location: New York, NY
