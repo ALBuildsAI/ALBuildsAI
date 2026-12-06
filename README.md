@@ -1,34 +1,29 @@
 # Anthony Lefebvre | ALBuildsAI
 
-I'm an IT and systems engineering professional with approximately 25 years of experience in technical support, systems administration, post-production engineering, and media technology.
+I'm an IT systems and post-production engineer with 20+ years of experience in technical support, systems administration, and media technology. I use AI and automation to simplify repetitive work and build tools that solve practical problems.
 
-I'm particularly interested in using AI and automation to simplify complex processes, reduce repetitive work, and solve everyday problems. My approach is to understand the problem first and build practical solutions that are easy to use and maintain.
-
-## Technical background
-
-- IT infrastructure, systems administration, and technical troubleshooting
-- Post-production engineering, broadcast and media workflows
-- Storage, networking, virtualization, and cloud technologies
-- AI-assisted application development and workflow automation
-
-## Current projects
+## Featured project
 
 ### Non-Negotiables
 
-A simple daily habit and accountability app designed to help people stay consistent without complicated tracking systems. Built using AI-assisted development and currently in beta testing.
+A beta web app for tracking up to three daily commitments and reviewing progress on a calendar. I used ChatGPT and Replit to build and refine it, with hands-on work defining requirements, testing edge cases, and preserving past activity records when users change their current habits.
 
-[View project case study](projects/non-negotiables.md) | [Try the live beta](https://non-negotiables-app-track.replit.app)
+[Read the case study and see screenshots](projects/non-negotiables.md) | [Try the beta](https://non-negotiables-app-track.replit.app)
 
-### AI and workflow automation
+## Technical background
 
-Exploring practical ways to use AI, ChatGPT, Replit, and Google Sheets to simplify manual processes and build useful tools.
+- Systems administration and troubleshooting for macOS and Windows workstations
+- Post-production engineering, broadcast, and remote media workflows
+- Shared storage, networking, virtualization, and cloud systems
+- AI-assisted application development and workflow automation
 
 ## Open to opportunities
 
-I'm interested in AI implementation, workflow automation, technical consulting, IT troubleshooting, and project-based work where I can apply my technical experience to real-world problems.
+I'm looking for a full-time role in technical support, systems administration, or media technology, ideally remote. I'm especially interested in work where I can troubleshoot systems and use automation to simplify everyday workflows.
 
 ## Contact
 
-- Email: [albuildsai.tech@gmail.com](mailto:albuildsai.tech@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/anthony-lefebvre/)
+- [Email](mailto:albuildsai.tech@gmail.com)
 - X: [@albuildsaitech](https://x.com/albuildsaitech)
-- Location: New York, NY
+- New York, NY
